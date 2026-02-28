@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Guia do torcedor</title>
+</head>
+<body>
+    <div class="welcome-overlay" id="welcome-overlay">
+        <div class="welcome-card" id="welcome-card">
+            <button id="close-welcome-btn" class="close-welcome-btn" title="Fechar">&times;</button>
+            <h2>Bem-vindo ao Guia do Torcedor!</h2>
+            <p>E aí, torcedor! Venha conhecer nosso futebol brasileiro.</p>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-left">
+            <button id="botao-voltar" class="botao-voltar" title="Voltar para o início">&larr;</button>
+        </div>
+        <div class="header-center">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/255px-Flag_of_Brazil.svg.png" alt="Seleção Brasileira" class="header-icon" id="selecao-icon">
+            <h1 id="main-title">Linha de ataque, jogador! Vamos para cima e busque os times das quatro divisões do Brasil</h1>
+        </div>
+        <div class="header-right">
+            <input type="text" id="buscaInput" placeholder="Busque pelo seu time">
+            <button id="botao-busca">Buscar</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="initial-content" id="initial-content">
+            <div class="division-selector-container">
+                <article class="division-card" id="botao-ver-todos">
+                    <h2>Série A</h2>
+                    <p>Ver os times da elite do futebol brasileiro.</p>
+                </article>
+                <article class="division-card" id="botao-serie-b">
+                    <h2>Série B</h2>
+                    <p>Acesso à segunda divisão nacional.</p>
+                </article>
+                <article class="division-card" id="botao-serie-c">
+                    <h2>Série C</h2>
+                    <p>Conheça os clubes da terceira divisão.</p>
+                </article>
+                <article class="division-card" id="botao-serie-d">
+                    <h2>Série D</h2>
+                    <p>Explore os times da base do futebol nacional.</p>
+                </article>
+            </div>
+
+            <div class="intro-text">
+                <h2>A História do Campeonato Brasileiro</h2>
+                <h3> Início: Quando o Brasil não tinha campeonato nacional</h3>
+                <p>No começo do futebol no Brasil, nas primeiras décadas do século XX, não existia nenhuma competição que reunisse clubes de vários estados. Cada estado organizava seu próprio campeonato, e era isso que definia quem era “o melhor”. Por muito tempo, o futebol brasileiro ficou limitado a isso, principalmente porque as viagens eram difíceis, caras e demoradas. Era quase impossível organizar um torneio nacional. Com o passar dos anos, alguns clubes mais fortes começaram a disputar amistosos entre si, especialmente entre Rio de Janeiro e São Paulo, os dois centros mais fortes do futebol nacional. A partir dessa troca de jogos, nasceu algo maior.</p>
+
+                <h3> A criação do Torneio Rio-São Paulo (1933)</h3>
+                <p>O Rio-São Paulo surgiu porque os melhores times do país estavam concentrados nesses dois estados — como Flamengo, Fluminense, Botafogo, Vasco, Corinthians, Palmeiras, São Paulo, Santos. Esse torneio foi o primeiro passo para um campeonato nacional, pois reunia grandes clubes, tinha muita rivalidade e atraía enorme atenção do público. Mas ainda não era um campeonato brasileiro. Era apenas um torneio regional, porém muito forte. Ele ficou tão importante que, por muitos anos, o campeão do Rio-São Paulo muitas vezes era considerado “o melhor time do Brasil”, mesmo que não fosse oficialmente.</p>
+
+                <h3> Taça Brasil (1959): O primeiro torneio realmente nacional</h3>
+                <p>Em 1959 a CBD (hoje CBF) criou a Taça Brasil, porque o Brasil precisava indicar um representante para a recém-criada Copa Libertadores da América. Esse torneio foi o primeiro campeonato de alcance nacional, mas com um detalhe importante: ➡️ Ele era disputado em formato de mata-mata, como a Copa do Brasil hoje. Participavam os campeões estaduais. Estados mais fortes, como Rio e São Paulo, entravam em fases mais avançadas, enquanto estados menores começavam antes. A Taça Brasil representou o primeiro passo real para um campeonato nacional, o início da disputa entre clubes do país inteiro e a primeira competição oficial reconhecida internacionalmente. Ela durou até 1968.</p>
+
+                <h3> Torneio Roberto Gomes Pedrosa – O “Robertão” (1967)</h3>
+                <p>Enquanto a Taça Brasil acontecia, outro movimento cresceu: a expansão do antigo Rio-São Paulo para outros estados. Assim nasceu o Robertão, que existiu de 1967 a 1970. Ele foi importante porque incluiu clubes do Sul, Minas Gerais e outros estados, era disputado em pontos corridos dentro de grupos, mais parecido com um campeonato moderno, e tinha nível técnico mais alto que a Taça Brasil. O Robertão é tão relevante que a CBF reconhece seus campeões como campeões brasileiros oficiais. Ele foi a transição final entre os torneios regionais e um campeonato nacional de verdade.</p>
+
+                <h3> O nascimento oficial do Campeonato Brasileiro (1971)</h3>
+                <p>Em 1971 foi criado oficialmente o Campeonato Nacional de Clubes, considerado o primeiro Campeonato Brasileiro. Embora tenha sido oficializado, o Brasileirão viveu uma das épocas mais confusas de sua história. Nos anos 70 e 80, o governo militar pressionava para incluir clubes de vários estados, a CBF mudava as regras quase todo ano e o número de participantes era enorme (chegando perto de 80 clubes em 1979). O formato variava a cada ano, com fases de grupos, quadrangulares e mata-matas. Apesar da bagunça, foi nesse período que o campeonato ganhou força nacional.</p>
+
+                <h3> A crise da Copa União (1987)</h3>
+                <p>Esse é um capítulo essencial da história. Em 1987, a CBF não tinha condições financeiras de organizar o campeonato. Então os principais clubes do país formaram o Clube dos 13 e criaram a Copa União, que foi organizada pelos clubes, mais moderna, bem patrocinada e muito bem aceita pela torcida. O Flamengo venceu o módulo principal (Módulo Verde). Mas a CBF criou outro módulo (Módulo Amarelo) e depois exigiu um cruzamento entre os campeões dos dois módulos. O Flamengo não aceitou jogar; o Sport aceitou, jogou, venceu, e a CBF reconheceu o Sport como o campeão oficial de 1987. Essa disputa é a maior polêmica da história do Brasileirão.</p>
+
+                <h3> Instabilidade dos anos 90 e início dos 2000</h3>
+                <p>Depois da crise de 87, o Brasileirão passou por um período ainda mais instável, com mudanças de regulamento constantes, "viradas de mesa" (times rebaixados que não caíam) e formatos confusos. Em 2000, a CBF virou alvo de processos judiciais e não organizou o campeonato. O Clube dos 13 criou a Copa João Havelange, que teve cerca de 100 clubes divididos em módulos. Foi o auge da bagunça.</p>
+
+                <h3> A grande virada: Início dos pontos corridos (2003)</h3>
+                <p>Em 2003, a CBF adotou o modelo que transformou o Brasileirão: pontos corridos com 20 clubes (inicialmente eram mais), todos contra todos em turno e returno (38 rodadas). Quem faz mais pontos é o campeão, e os 4 últimos são rebaixados. Esse modelo trouxe estabilidade, justiça esportiva, calendário organizado e crescimento técnico. Foi o começo da era moderna do futebol brasileiro.</p>
+
+                <h3> Fixação em 20 clubes (2006)</h3>
+                <p>Em 2006, finalmente o Brasileirão se estabilizou com 20 clubes, pontos corridos e rebaixamento direto. Esse formato se mantém até hoje e é considerado o período mais coerente e profissional da história do campeonato.</p>
+            </div>
+        </section>
+        <section class="card-container"></section>
+
+        <section class="detalhe-clube-container" id="detalhe-clube-container">
+            <div class="detalhe-clube-card">
+                <img id="detalhe-escudo" src="" alt="Escudo do clube">
+                <h2 id="detalhe-nome"></h2>
+                <p id="detalhe-ano"></p>
+                <p id="detalhe-descricao"></p>
+                <div id="detalhe-resumo" class="detalhe-resumo-texto"></div>
+                <a id="detalhe-link" href="" target="_blank" rel="noopener noreferrer" class="detalhe-link-site">Site oficial do clube</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-location">
+            Brasil
+        </div>
+        <ul class="footer-links">
+            <li>
+                <a href="https://github.com/rafaeldamaceno47-star">github</a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/rafael-damaceno-065887213">linkedin</a>
+            </li>
+        </ul>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

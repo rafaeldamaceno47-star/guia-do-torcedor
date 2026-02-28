@@ -1,0 +1,92 @@
+body.selecao-page::before {
+    background-image: url('https://cdn.imagine.art/processed/c446bf97-d9d8-4e97-ae33-b0b4ec50145f'); /* Imagem de fundo da tela inicial */
+    background-size: cover;
+    filter: blur(5px); /* Mesmo filtro da tela inicial */
+}
+
+#detalhe-selecao-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.detalhe-selecao-card {
+    background-color: rgba(1, 4, 15, 0.9);
+    border: 1px solid #fddc0a; /* Cor amarela da seleção */
+    border-radius: 12px;
+    padding: 3rem;
+    max-width: 900px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#detalhe-selecao-escudo {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 2rem;
+}
+
+#detalhe-selecao-nome {
+    font-size: 3.5rem;
+    color: #fddc0a;
+    margin: 0;
+}
+
+.detalhe-selecao-resumo-texto {
+    margin-top: 2rem;
+    text-align: left;
+    width: 100%;
+}
+
+.detalhe-selecao-resumo-texto h4 {
+    color: #fddc0a;
+    font-size: 1.8rem;
+    border-bottom: 1px solid var(--tertiary-color);
+    padding-bottom: 0.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.detalhe-selecao-resumo-texto p, .detalhe-selecao-resumo-texto li {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    color: var(--secondary-color);
+}
+
+.detalhe-selecao-resumo-texto ul {
+    padding-left: 20px;
+    list-style: none;
+}
+.detalhe-selecao-resumo-texto li {
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.detalhe-selecao-resumo-texto li::before {
+    content: '🏆'; /* Ícone de troféu */
+    position: absolute;
+    left: 0;
+    color: #fddc0a;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Responsividade para a página da Seleção */
+@media (max-width: 600px) {
+    .detalhe-selecao-card {
+        padding: 1.5rem;
+    }
+    #detalhe-selecao-nome {
+        font-size: 2rem;
+    }
+}

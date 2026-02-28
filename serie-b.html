@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Guia do Torcedor - Série B</title>
+</head>
+<body>
+    <header>
+        <div class="header-left"> 
+            <a href="index.html" class="botao-voltar" id="botao-voltar-serie"></a>
+        </div>
+        <div class="header-center">
+            <h1 id="main-title">Guia do Torcedor - Série B</h1>
+        </div>
+        <div class="header-right">
+            <input type="text" id="busca" placeholder="Buscar time da Série B...">
+            <button id="botao-busca">Buscar</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="card-container" id="card-container"></section>
+
+        <section class="detalhe-clube-container" id="detalhe-clube-container">
+            <div class="detalhe-clube-card">
+                <img id="detalhe-escudo" src="" alt="Escudo do clube">
+                <h2 id="detalhe-nome"></h2>
+                <p id="detalhe-ano"></p>
+                <p id="detalhe-descricao"></p>
+                <div id="detalhe-resumo" class="detalhe-resumo-texto"></div>
+
+                <a id="detalhe-link" href="" target="_blank" rel="noopener noreferrer" class="detalhe-link-site">Site oficial do clube</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-location">Brasil</div>
+        <ul class="footer-links">
+            <li><a href="https://github.com/rafaeldamaceno47-star">github</a></li>
+            <li><a href="https://www.linkedin.com/in/rafael-damaceno-065887213">linkedin</a></li>
+        </ul>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script src="script-b.js"></script>
+</body>
+</html>
